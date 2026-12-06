@@ -12,7 +12,7 @@ public class ArrayMinMax {
 		int max = arrayint[0];
 		int min = arrayint[0];
 		
-		for(int i = 1; i < arrayint.length; ++i) {
+		for(int i = 1; i < arrayint.length; i++) {
 			
 			if(arrayint[i] > max) max = arrayint[i];
 			if(arrayint[i] < min) min = arrayint[i];

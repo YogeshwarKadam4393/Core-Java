@@ -19,7 +19,9 @@ public class ANAGRAM_TYPE_02 {
 		Arrays.sort(arr2);
 		
 		if(Arrays.equals(arr1, arr2)) {
-			System.out.println();
+			System.out.println("Its Anagram");
+		} else {
+			System.out.println("Not An Anagram");
 		}
 	}
 }

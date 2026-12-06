@@ -7,9 +7,9 @@ public class FACTORIAL {
 	public static void main(String[] args) {
 		
 		int factorial = 1;
-		int n = 6;
-		int i;
-		for(i = 1; i <= n ; ++i) {
+		int n = 4;
+		
+		for(int i = 1; i <= n ; i++) {
 			factorial *= i;
 		}
 		System.out.println("The Factorial Of " + n + " is " + factorial);
